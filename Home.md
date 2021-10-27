@@ -6,5 +6,5 @@
 | ------------- |:-------------:| -----:|
 | [T-Rex](T-Rex)      | Terrestre | Agresivo |
 | [Eurypterida](Eurypterida)      | Acuatico/Terrestre|   Agresivo|
-| [Tropeognathus](  | Volador      |  Neutral |
+| [Tropeognathus](Tropeognathus) | Volador      |  Neutral |
 
