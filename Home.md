@@ -4,7 +4,7 @@
 
 | Dinosaurio| Tipo| Comportamiento|
 | ------------- |:-------------:| -----:|
-| [T-Rex](www.wewis.com)      | Terrestre | Agresivo |
-| [Ovis]      | Terrestre |   Pasivo |
-| [Tropeognathus]  | Volador      |  Neutral |
+| [T-Rex](T-Rex)      | Terrestre | Agresivo |
+| [Eurypterida](Eurypterida)      | Acuatico/Terrestre|   Agresivo|
+| [Tropeognathus](  | Volador      |  Neutral |
 
