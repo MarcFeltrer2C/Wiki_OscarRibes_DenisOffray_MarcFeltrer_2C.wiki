@@ -1,1 +1,1 @@
-En esta Wiki podras ver los diferentes tipos de dragones en Ark Survival Evolved.
+En esta Wiki podrás ver los diferentes tipos de dragones en Ark Survival Evolved.
