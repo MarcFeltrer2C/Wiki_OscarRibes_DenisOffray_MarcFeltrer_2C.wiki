@@ -1,2 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.epicgames.com%2Fstore%2Fes-ES%2Fp%2Fark&psig=AOvVaw1Cja_Qcr_TtHHJTIApX9gW&ust=1635438648253000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOCmlvGB6_MCFQAAAAAdAAAAABBJ)
 En esta Wiki podrás ver los diferentes tipos de dragones en Ark Survival Evolved.
