@@ -5,6 +5,6 @@
 | Dinosaurio| Tipo| Comportamiento|
 | ------------- |:-------------:| -----:|
 | T-Rex      | Terrestre | Agresivo|
-| col 2 is      | centered      |   $12 |
+| Ovis      | Terrestre |   Pasivo|
 | zebra stripes | are neat      |    $1 |
 
