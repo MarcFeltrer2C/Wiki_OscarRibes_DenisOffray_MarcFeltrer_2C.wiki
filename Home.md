@@ -7,4 +7,5 @@
 | [T-Rex](T-Rex)      | Terrestre | Agresivo |
 | [Eurypterida](Eurypterida)      | Acuatico/Terrestre|   Agresivo|
 | [Tropeognathus](Tropeognathus) | Volador      |  Neutral |
+| [Denisognathus](Denisognathus) | Desconocido|  Pasivo/Solo sabe morir|
 
