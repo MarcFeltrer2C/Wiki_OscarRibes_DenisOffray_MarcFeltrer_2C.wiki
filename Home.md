@@ -1,6 +1,6 @@
 ![ARK](https://www.seekpng.com/png/full/224-2245945_ark-survival-evolved-logo-png.png)
 
-# En esta Wiki podrás ver los diferentes tipos de dragones en Ark Survival Evolved. #
+# En esta Wiki podrás ver los diferentes tipos de dinosaurios en Ark Survival Evolved. #
 Colons can be used to align columns.
 
 | Tables        | Are           | Cool  |
