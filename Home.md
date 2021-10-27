@@ -1,2 +1,2 @@
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.seekpng.com%2Fipng%2Fu2w7r5a9w7i1a9q8_ark-survival-evolved-logo-png%2F&psig=AOvVaw0y2Bg2Pi6Q5WwmjdMbdWm-&ust=1635438830714000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMid6saC6_MCFQAAAAAdAAAAABBt
+https://www.seekpng.com/png/full/224-2245945_ark-survival-evolved-logo-png.png
 En esta Wiki podrás ver los diferentes tipos de dragones en Ark Survival Evolved.
