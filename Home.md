@@ -4,7 +4,7 @@
 
 | Dinosaurio| Tipo| Comportamiento|
 | ------------- |:-------------:| -----:|
-| T-Rex      | Terrestre | Agresivo|
-| Ovis      | Terrestre |   Pasivo|
-| zebra stripes | are neat      |    $1 |
+| T-Rex      | Terrestre | Agresivo |
+| Ovis      | Terrestre |   Pasivo |
+| Tropeognathus  | Volador      |  Neutral |
 
