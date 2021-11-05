@@ -2,7 +2,7 @@ El Denisognathus, uno de los dinosaurios mas dificiles de encontrar y tamear en 
 
 
 
-| Atributo| Valor|
+| **Atributo**| **Valor**|
 | ------------- |:-------------:|
 | Health| 4|
 | Stamina| 1000|
